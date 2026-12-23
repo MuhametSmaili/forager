@@ -979,7 +979,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "02d4bde3-c978-49ae-a180-693a822fd69f")
-		(at 65 -45 -90)
+		(at 65 -47 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD1"
@@ -2479,7 +2479,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "0571a5c8-b9f7-4c56-9f4b-7254f315eadd")
-		(at 45 16.5 180)
+		(at 42 17 180)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD17"
@@ -4897,7 +4897,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "147a6630-0c48-4da4-8730-6a10fc72ba40")
-		(at 82 13.5 90)
+		(at 84 8.5 90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD13"
@@ -5241,7 +5241,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "148352af-914d-4cae-8be9-23c814c61eca")
-		(at 77.4 -45 -90)
+		(at 77.4 -47 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD5"
@@ -5585,7 +5585,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "16c5e21c-6b38-4100-8a20-bd4d068e8730")
-		(at 69 -27 -90)
+		(at 69 -29 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD8"
@@ -5929,7 +5929,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "1ceafad3-b56e-4f15-b1c0-684899dad528")
-		(at 68.4 -45 -90)
+		(at 68.4 -47 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD2"
@@ -6273,10 +6273,10 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "1e19b944-e3c8-42a2-9eaf-0b84fc71bb96")
-		(at 107 -11 180)
+		(at 107 -7)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH10"
-			(at 5 -7.4 180)
+			(at 5 -7.4)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "61778675-4aa9-4f0d-a820-800262667afb")
@@ -6289,7 +6289,7 @@
 			)
 		)
 		(property "Value" "ChocHS"
-			(at 0 0 180)
+			(at 0 0)
 			(layer "B.Fab")
 			(uuid "7f00daf0-a8a1-4ee6-aebf-ad5ac4b1d49b")
 			(effects
@@ -6301,7 +6301,7 @@
 			)
 		)
 		(property "Footprint" "Custom:SW_choc_v1_HS_MBK"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -6315,7 +6315,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -6329,7 +6329,7 @@
 			)
 		)
 		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -6343,7 +6343,7 @@
 			)
 		)
 		(property "LCSC" "C5333465"
-			(at 0 0 180)
+			(at 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -6927,7 +6927,7 @@
 			(uuid "b357d16e-e1db-4b41-8a6d-b84ac47bd8d2")
 		)
 		(fp_text user "LED"
-			(at 0 4.7 0)
+			(at 0 4.7 180)
 			(unlocked yes)
 			(layer "Cmts.User")
 			(uuid "5703a3c9-f7ee-455e-a976-c617192d090b")
@@ -6939,7 +6939,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.496 -5.025 180)
+			(at 2.496 -5.025)
 			(layer "B.Fab")
 			(uuid "b02a6306-4184-4c66-ab4a-abbcec92c350")
 			(effects
@@ -6951,7 +6951,7 @@
 			)
 		)
 		(pad "" np_thru_hole circle
-			(at -5.5 0)
+			(at -5.5 0 180)
 			(size 1.7 1.7)
 			(drill 1.7)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -6963,7 +6963,7 @@
 			(uuid "7a4e9855-3623-4842-bfd5-5c1404906424")
 		)
 		(pad "" np_thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 3.4 3.4)
 			(drill 3.4)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -6975,7 +6975,7 @@
 			(uuid "13f1ff2e-fc19-4ac9-8261-fdb73553943e")
 		)
 		(pad "" np_thru_hole circle
-			(at 5.5 0)
+			(at 5.5 0 180)
 			(size 1.7 1.7)
 			(drill 1.7)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -6987,7 +6987,7 @@
 			(uuid "5e658c9a-b7bc-4ff9-b1ec-7e6c404bbfd5")
 		)
 		(pad "1" thru_hole circle
-			(at 5 -3.75 180)
+			(at 5 -3.75)
 			(size 3.3 3.3)
 			(drill 3)
 			(layers "*.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu"
@@ -7003,7 +7003,7 @@
 			(uuid "8a9a3ebf-021c-4a4a-897c-d11c22bc089d")
 		)
 		(pad "1" smd rect
-			(at 6.55 -3.75 180)
+			(at 6.55 -3.75)
 			(size 1.2 2.6)
 			(layers "B.Cu")
 			(net 49 "/RCOL0")
@@ -7012,7 +7012,7 @@
 			(uuid "a48bda4a-3896-43cf-a83f-5909afab28ea")
 		)
 		(pad "1" smd roundrect
-			(at 8.245 -3.75 180)
+			(at 8.245 -3.75)
 			(size 2.65 2.6)
 			(layers "B.Cu" "B.Paste" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -7022,7 +7022,7 @@
 			(uuid "b6b6dd1b-92ba-4a3a-b66d-e166df0deb93")
 		)
 		(pad "2" smd roundrect
-			(at -3.245 -5.95 180)
+			(at -3.245 -5.95)
 			(size 2.65 2.6)
 			(layers "B.Cu" "B.Paste" "B.Mask")
 			(roundrect_rratio 0.1)
@@ -7032,7 +7032,7 @@
 			(uuid "15d2d336-54ce-4246-9854-7244bed2d77b")
 		)
 		(pad "2" smd rect
-			(at -1.55 -5.95)
+			(at -1.55 -5.95 180)
 			(size 1.2 2.6)
 			(layers "B.Cu")
 			(net 55 "Net-(RD10-A)")
@@ -7041,7 +7041,7 @@
 			(uuid "992dbc1f-0698-42da-9ea1-94a9fe15e27f")
 		)
 		(pad "2" thru_hole circle
-			(at 0 -5.95 180)
+			(at 0 -5.95)
 			(size 3.3 3.3)
 			(drill 3)
 			(layers "*.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu"
@@ -7426,7 +7426,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "273be44d-36e1-41e4-ba94-b62bc91931f6")
-		(at -62 -1.5 90)
+		(at -62 -2.25 90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "LD15"
@@ -8114,7 +8114,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3058016e-a586-4fe1-a503-9f1708d5a35a")
-		(at 72 -27 -90)
+		(at 72 -29 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD9"
@@ -9478,7 +9478,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "32d1be2e-4bf3-430a-8c2b-3717933a463c")
-		(at 44.5 10 90)
+		(at 43.5 5 90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD12"
@@ -9822,7 +9822,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "3511f9f8-3a20-4474-bd09-f7b78266ac4d")
-		(at -89 -34)
+		(at -89 -36)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH2"
 			(at 5 -7.4 0)
@@ -10631,7 +10631,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "3659b530-39d7-4a18-91e7-ea108f895bf4")
-		(at -89 -17 180)
+		(at -89 -19 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH7"
 			(at 5 -7.4 180)
@@ -11440,7 +11440,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "3b865acc-27c1-4d76-aab1-cb79a3c49bf7")
-		(at 63 -27 -90)
+		(at 63 -29 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD6"
@@ -11784,7 +11784,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "3f42bcf9-64c7-443b-a250-1b8e255871cd")
-		(at 89 0)
+		(at 89 -2)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH14"
 			(at 5 -7.4 0)
@@ -14211,7 +14211,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "4bce8027-acc1-423d-990c-cd079aef2f3f")
-		(at -107 6 180)
+		(at -107 10 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH11"
 			(at 5 -7.4 180)
@@ -15020,7 +15020,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "4fa2587a-8ff4-4ff0-8e7f-966aa2678ed2")
-		(at 66 -27 -90)
+		(at 66 -29 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD7"
@@ -15364,7 +15364,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "5c37b940-7788-4023-92d7-bb98b206bf1e")
-		(at 89 -17 180)
+		(at 89 -19 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH9"
 			(at 5 -7.4 180)
@@ -16173,7 +16173,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "5cc9747a-652c-493d-968b-524ffbd97de8")
-		(at -71 -5)
+		(at -71 -7)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH13"
 			(at 5 -7.4 0)
@@ -17279,7 +17279,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "617a4867-0acf-4e09-a312-31d360aea988")
-		(at -71 -39)
+		(at -71 -41)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH3"
 			(at 5 -7.4 0)
@@ -19306,7 +19306,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "6b32cea0-96ab-4be0-b614-ff71320138b9")
-		(at -71 -22 180)
+		(at -71 -24 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH8"
 			(at 5 -7.4 180)
@@ -20115,7 +20115,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "6bb80008-33b7-415c-aed4-3ba80724ec57")
-		(at -68 -1.5 90)
+		(at -68 -2.25 90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "LD13"
@@ -20683,7 +20683,7 @@
 	(footprint "Nuts_SMD:SMTSO2020MTJ_M2"
 		(layer "B.Cu")
 		(uuid "7132e568-242f-45a5-b155-d1226b1c21a4")
-		(at 93.25 -45.75 180)
+		(at 93.25 -47.75 180)
 		(property "Reference" "REF**"
 			(at 0 2.5 0)
 			(unlocked yes)
@@ -22413,7 +22413,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "81158c28-53fd-4824-ac44-40f6132084e7")
-		(at -107 -28 180)
+		(at -107 -24 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH1"
 			(at 5 -7.4 180)
@@ -23222,7 +23222,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "845fa8df-afd4-4c67-855a-2fdbce1fd31b")
-		(at 71 -5)
+		(at 71 -7)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH13"
 			(at 5 -7.4 0)
@@ -24375,7 +24375,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "88f29650-daa8-41cf-8c50-1dbbd636fe0d")
-		(at -107 -11 180)
+		(at -107 -7 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH6"
 			(at 5 -7.4 180)
@@ -25528,7 +25528,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "8caffdc1-fcc1-4af3-81f8-df9b473bf3da")
-		(at 107 -28 180)
+		(at 107 -24 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH5"
 			(at 5 -7.4 180)
@@ -26757,7 +26757,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "9501cbe5-5926-46cd-9e1e-99d9640d86c7")
-		(at -89 0)
+		(at -89 -2)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "LCH12"
 			(at 5 -7.4 0)
@@ -27566,7 +27566,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "9c616276-4d9b-4512-b6f6-d8f6ae8e93ec")
-		(at 71 -22 180)
+		(at 71 -24 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH8"
 			(at 5 -7.4 180)
@@ -30229,7 +30229,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "a2f6520d-f456-475e-a688-70b2ff65bb46")
-		(at 45 19.5 180)
+		(at 42 19.5 180)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD16"
@@ -33223,7 +33223,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "a8b18420-645d-418b-b75f-6d0e68c51f2b")
-		(at 89 -34 180)
+		(at 89 -36 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH4"
 			(at 5 -7.4 180)
@@ -34032,7 +34032,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "ac43e4bd-6dac-4238-9057-903e1acb41f7")
-		(at -65 -1.5 90)
+		(at -65 -2.25 90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "LD14"
@@ -35876,7 +35876,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "c99f0287-b865-4994-ab10-f7d553dd70da")
-		(at 107 6 180)
+		(at 107 10 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH15"
 			(at 5 -7.4 180)
@@ -38185,7 +38185,7 @@
 	(footprint "PCM_marbastlib-various:SW_MSK12C02-HB"
 		(layer "B.Cu")
 		(uuid "d5beb4ec-2c3e-46ad-9330-26812df88591")
-		(at -116.45 -16 -90)
+		(at -116.45 5 -90)
 		(descr "12V 50mA SMD toggle switch, available at LCSC/JLCPCB (C431541)")
 		(tags "switch toggle smd ")
 		(property "Reference" "PSW1"
@@ -38954,7 +38954,7 @@
 	(footprint "PCM_marbastlib-various:SW_MSK12C02-HB"
 		(layer "B.Cu")
 		(uuid "d62401a0-9a34-45b7-9421-66c0382e58fd")
-		(at 116.45 -16 90)
+		(at 116.45 5 90)
 		(descr "12V 50mA SMD toggle switch, available at LCSC/JLCPCB (C431541)")
 		(tags "switch toggle smd ")
 		(property "Reference" "PSW2"
@@ -41688,7 +41688,7 @@
 	(footprint "Nuts_SMD:SMTSO2020MTJ_M2"
 		(layer "B.Cu")
 		(uuid "e55bcc1f-b061-4695-8d64-5d8c674c4978")
-		(at -93.25 -45.75 180)
+		(at -93.25 -47.75 180)
 		(property "Reference" "REF**"
 			(at 0 2.5 0)
 			(unlocked yes)
@@ -41800,7 +41800,7 @@
 	(footprint "Custom:SW_choc_v1_HS_MBK"
 		(layer "B.Cu")
 		(uuid "e8b371ba-6876-4f1e-8665-aad92b088868")
-		(at 71 -39 180)
+		(at 71 -41 180)
 		(descr "Hotswap footprint for Kailh Choc style switches")
 		(property "Reference" "RCH3"
 			(at 5 -7.4 180)
@@ -42609,7 +42609,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "e99891be-0338-4bda-a6bb-837f526e2c3f")
-		(at 71.4 -45 -90)
+		(at 71.4 -47 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD3"
@@ -43065,7 +43065,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "ed082c5e-5c49-4a0e-8313-b5aeddd53bb1")
-		(at 75 -27 -90)
+		(at 75 -29 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD10"
@@ -44097,7 +44097,7 @@
 	(footprint "Diode_SMD:D_SOD-123"
 		(layer "B.Cu")
 		(uuid "fb1a537d-ca4e-40ea-a6e7-08b4a10854a7")
-		(at 74.4 -45 -90)
+		(at 74.4 -47 -90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "RD4"
@@ -45471,28 +45471,6 @@
 			)
 		)
 	)
-	(gr_rect
-		(start 46 1)
-		(end 80 15)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill none)
-		(layer "B.SilkS")
-		(uuid "4aa921b9-ef66-4d56-ac7c-ec0975af52f5")
-	)
-	(gr_rect
-		(start -80 1)
-		(end -46 15)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill none)
-		(layer "B.SilkS")
-		(uuid "b8edfdeb-1950-4a21-b3ce-07d2ce20a834")
-	)
 	(gr_circle
 		(center 107.810753 -35.548753)
 		(end 109.010753 -35.548753)
@@ -45516,8 +45494,8 @@
 		(uuid "3cb42f0f-80ab-4149-a5f9-033ae1241cce")
 	)
 	(gr_line
-		(start -77.95 -11.95)
-		(end -64.05 1.95)
+		(start -77.95 -13.95)
+		(end -64.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45526,8 +45504,8 @@
 		(uuid "027a028e-1a2a-4ce7-9e34-b2511c2c225f")
 	)
 	(gr_line
-		(start -64.05 1.95)
-		(end -64.05 -11.95)
+		(start -64.05 -0.05)
+		(end -64.05 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45536,8 +45514,8 @@
 		(uuid "02d58ccf-13a6-410d-99bf-f59771dec1a9")
 	)
 	(gr_line
-		(start 82.05 -23.95)
-		(end 95.95 -23.95)
+		(start 82.05 -25.95)
+		(end 95.95 -25.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45586,8 +45564,8 @@
 		(uuid "048806bb-9ca8-4b8c-a559-6a615d96da89")
 	)
 	(gr_line
-		(start -113.95 -17.95)
-		(end -113.95 -4.05)
+		(start -113.95 -13.95)
+		(end -113.95 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45606,8 +45584,8 @@
 		(uuid "05a71a61-a501-4403-8817-67088db70d65")
 	)
 	(gr_line
-		(start -82.05 6.95)
-		(end -82.05 -6.95)
+		(start -82.05 4.95)
+		(end -82.05 -8.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45637,8 +45615,8 @@
 		(uuid "0854e4dc-8dfd-456f-bea2-0c1b1cfb5205")
 	)
 	(gr_line
-		(start 77.95 -28.95)
-		(end 77.95 -15.05)
+		(start 77.95 -30.95)
+		(end 77.95 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45657,8 +45635,8 @@
 		(uuid "09810344-4043-4894-9fda-1cfcb0063d7f")
 	)
 	(gr_line
-		(start -100.05 -34.95)
-		(end -113.95 -34.95)
+		(start -100.05 -30.95)
+		(end -113.95 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45667,8 +45645,8 @@
 		(uuid "0a6de740-9d09-4613-a80d-d3374344831a")
 	)
 	(gr_line
-		(start 100.05 -0.95)
-		(end 113.95 -0.95)
+		(start 100.05 3.05)
+		(end 113.95 3.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45718,8 +45696,8 @@
 		(uuid "0f45d694-731b-46dc-a31f-24aad8ec4f8b")
 	)
 	(gr_line
-		(start 113.95 -17.95)
-		(end 100.05 -4.05)
+		(start 113.95 -13.95)
+		(end 100.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45738,8 +45716,8 @@
 		(uuid "1341317b-19f2-4556-94e8-bd7b3445b97b")
 	)
 	(gr_line
-		(start 77.95 -45.95)
-		(end 77.95 -32.05)
+		(start 77.95 -47.95)
+		(end 77.95 -34.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45748,8 +45726,8 @@
 		(uuid "14022b46-3e06-4db3-b650-348d801fc4b3")
 	)
 	(gr_line
-		(start -113.95 -21.05)
-		(end -100.05 -21.05)
+		(start -113.95 -17.05)
+		(end -100.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45768,8 +45746,8 @@
 		(uuid "1aa943a4-435d-4de3-b3b4-af96d7e59dd8")
 	)
 	(gr_line
-		(start 77.95 -11.95)
-		(end 77.95 1.95)
+		(start 77.95 -13.95)
+		(end 77.95 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45798,8 +45776,8 @@
 		(uuid "1e395501-9e02-4405-bd42-ce60f69881a2")
 	)
 	(gr_line
-		(start 100.05 -34.95)
-		(end 113.95 -34.95)
+		(start 100.05 -30.95)
+		(end 113.95 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45808,8 +45786,8 @@
 		(uuid "1ffe1874-b342-4d8c-8194-f1f1c8e59872")
 	)
 	(gr_line
-		(start -113.95 -34.95)
-		(end -100.05 -21.05)
+		(start -113.95 -30.95)
+		(end -100.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45818,8 +45796,8 @@
 		(uuid "21054da2-e29d-4094-89cf-48cd7c2cae30")
 	)
 	(gr_line
-		(start 113.95 -34.95)
-		(end 100.05 -21.05)
+		(start 113.95 -30.95)
+		(end 100.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45849,8 +45827,8 @@
 		(uuid "2166378e-e262-4f1c-a373-cae3ae2f05ab")
 	)
 	(gr_line
-		(start -77.95 -28.95)
-		(end -77.95 -15.05)
+		(start -77.95 -30.95)
+		(end -77.95 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45889,8 +45867,8 @@
 		(uuid "28c9f8ce-26e0-44f5-a931-16e07210bc7a")
 	)
 	(gr_line
-		(start 77.95 -45.95)
-		(end 64.05 -32.05)
+		(start 77.95 -47.95)
+		(end 64.05 -34.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45899,8 +45877,8 @@
 		(uuid "296eccbe-ef49-418c-a839-1e924baa6e45")
 	)
 	(gr_line
-		(start -77.95 -15.05)
-		(end -64.05 -15.05)
+		(start -77.95 -17.05)
+		(end -64.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45909,8 +45887,8 @@
 		(uuid "2a3abff1-aa42-4fd9-855d-4e34940d3ac8")
 	)
 	(gr_line
-		(start -82.05 -10.05)
-		(end -82.05 -23.95)
+		(start -82.05 -12.05)
+		(end -82.05 -25.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45929,8 +45907,8 @@
 		(uuid "2c184a4d-e887-443d-a702-7abfe63bc9ca")
 	)
 	(gr_line
-		(start -64.05 -28.95)
-		(end -77.95 -28.95)
+		(start -64.05 -30.95)
+		(end -77.95 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45949,8 +45927,8 @@
 		(uuid "33e62bd6-5cbf-4ca2-aef6-cec653df40ba")
 	)
 	(gr_line
-		(start -77.95 -11.95)
-		(end -77.95 1.95)
+		(start -77.95 -13.95)
+		(end -77.95 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45959,8 +45937,8 @@
 		(uuid "358af451-1b19-4c5f-a450-bdd0c4a26b9a")
 	)
 	(gr_line
-		(start -95.95 -10.05)
-		(end -82.05 -10.05)
+		(start -95.95 -12.05)
+		(end -82.05 -12.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -45999,8 +45977,8 @@
 		(uuid "3761025b-6c33-4078-9a11-0c1220fe1da4")
 	)
 	(gr_line
-		(start 95.95 -23.95)
-		(end 95.95 -10.05)
+		(start 95.95 -25.95)
+		(end 95.95 -12.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46009,8 +45987,8 @@
 		(uuid "383dbedc-bcb1-4fb7-8995-847094ae8086")
 	)
 	(gr_line
-		(start 95.95 -6.95)
-		(end 82.05 6.95)
+		(start 95.95 -8.95)
+		(end 82.05 4.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46039,8 +46017,8 @@
 		(uuid "41d75015-2a90-4b06-9c64-9477d2a675c1")
 	)
 	(gr_line
-		(start -95.95 6.95)
-		(end -82.05 6.95)
+		(start -95.95 4.95)
+		(end -82.05 4.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46109,8 +46087,8 @@
 		(uuid "4ecd0c33-79fe-4c05-a7ef-73e47d6f51cb")
 	)
 	(gr_line
-		(start -82.05 -6.95)
-		(end -95.95 -6.95)
+		(start -82.05 -8.95)
+		(end -95.95 -8.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46140,8 +46118,8 @@
 		(uuid "5485e623-6497-47eb-9d0f-6a2bcf970588")
 	)
 	(gr_line
-		(start 77.95 -15.05)
-		(end 64.05 -15.05)
+		(start 77.95 -17.05)
+		(end 64.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46150,8 +46128,8 @@
 		(uuid "574efc81-6082-4c9e-badb-1ff22f4adefb")
 	)
 	(gr_line
-		(start 77.95 -32.05)
-		(end 64.05 -32.05)
+		(start 77.95 -34.05)
+		(end 64.05 -34.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46180,8 +46158,8 @@
 		(uuid "607f3a86-2df9-4e19-8759-ca1afe38bd61")
 	)
 	(gr_line
-		(start 64.05 -11.95)
-		(end 77.95 -11.95)
+		(start 64.05 -13.95)
+		(end 77.95 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46190,8 +46168,8 @@
 		(uuid "61ed8224-f18e-4bf0-8ed0-16f2767e34dd")
 	)
 	(gr_line
-		(start 64.05 -45.95)
-		(end 77.95 -45.95)
+		(start 64.05 -47.95)
+		(end 77.95 -47.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46200,8 +46178,8 @@
 		(uuid "6319906b-6338-4bc8-87de-10ce12a686a4")
 	)
 	(gr_line
-		(start 82.05 6.95)
-		(end 82.05 -6.95)
+		(start 82.05 4.95)
+		(end 82.05 -8.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46210,8 +46188,8 @@
 		(uuid "6408fd56-bb12-41c1-a681-ced09b27dc82")
 	)
 	(gr_line
-		(start 82.05 -10.05)
-		(end 95.95 -23.95)
+		(start 82.05 -12.05)
+		(end 95.95 -25.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46220,8 +46198,8 @@
 		(uuid "644d37b5-6548-4df8-83c7-d3ba1cc68706")
 	)
 	(gr_line
-		(start -95.95 -6.95)
-		(end -82.05 6.95)
+		(start -95.95 -8.95)
+		(end -82.05 4.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46230,8 +46208,8 @@
 		(uuid "6499a42a-8be1-46ec-a9a8-7050392562ac")
 	)
 	(gr_line
-		(start -82.05 -27.05)
-		(end -82.05 -40.95)
+		(start -82.05 -29.05)
+		(end -82.05 -42.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46240,8 +46218,8 @@
 		(uuid "64de20c2-306f-4813-8475-f2a8133eed6a")
 	)
 	(gr_line
-		(start -113.95 -17.95)
-		(end -100.05 -4.05)
+		(start -113.95 -13.95)
+		(end -100.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46250,8 +46228,8 @@
 		(uuid "665f7a2d-fd5b-4f5c-bcfe-537f18019503")
 	)
 	(gr_line
-		(start -77.95 -45.95)
-		(end -77.95 -32.05)
+		(start -77.95 -47.95)
+		(end -77.95 -34.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46270,8 +46248,8 @@
 		(uuid "6a0e4d79-061b-46f4-a041-c9dd55d5d213")
 	)
 	(gr_line
-		(start 100.05 -4.05)
-		(end 100.05 -17.95)
+		(start 100.05 -0.05)
+		(end 100.05 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46280,8 +46258,8 @@
 		(uuid "6bb7838f-9880-4063-b75a-1a10a26ccc1b")
 	)
 	(gr_line
-		(start 82.05 -10.05)
-		(end 82.05 -23.95)
+		(start 82.05 -12.05)
+		(end 82.05 -25.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46300,8 +46278,8 @@
 		(uuid "6f368447-3cb8-4668-888f-a08ead9d9a79")
 	)
 	(gr_line
-		(start 95.95 -27.05)
-		(end 82.05 -27.05)
+		(start 95.95 -29.05)
+		(end 82.05 -29.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46310,8 +46288,8 @@
 		(uuid "7092cb1c-b58d-47ee-9443-baef67720953")
 	)
 	(gr_line
-		(start 82.05 -6.95)
-		(end 95.95 -6.95)
+		(start 82.05 -8.95)
+		(end 95.95 -8.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46320,8 +46298,8 @@
 		(uuid "71bb1850-8b8b-4113-935e-c0b7d4fce98b")
 	)
 	(gr_line
-		(start -77.95 -45.95)
-		(end -64.05 -32.05)
+		(start -77.95 -47.95)
+		(end -64.05 -34.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46330,8 +46308,8 @@
 		(uuid "728395fc-4944-46fd-9992-90dc8317e72a")
 	)
 	(gr_line
-		(start 100.05 12.95)
-		(end 100.05 -0.95)
+		(start 100.05 16.95)
+		(end 100.05 3.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46340,8 +46318,8 @@
 		(uuid "72aa3138-ac4a-4b09-b688-866e6f8fe840")
 	)
 	(gr_line
-		(start 113.95 -34.95)
-		(end 113.95 -21.05)
+		(start 113.95 -30.95)
+		(end 113.95 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46370,8 +46348,8 @@
 		(uuid "79543cd9-bdb9-4e59-9b4b-42be76d1b3f4")
 	)
 	(gr_line
-		(start -95.95 -40.95)
-		(end -82.05 -27.05)
+		(start -95.95 -42.95)
+		(end -82.05 -29.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46400,8 +46378,8 @@
 		(uuid "79cfc43e-8264-4ce0-949f-fba02f6a1570")
 	)
 	(gr_line
-		(start 113.95 -0.95)
-		(end 113.95 12.95)
+		(start 113.95 3.05)
+		(end 113.95 16.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46440,8 +46418,8 @@
 		(uuid "84c9a6cf-b7d9-456c-aa63-1da574747f05")
 	)
 	(gr_line
-		(start 95.95 -40.95)
-		(end 82.05 -27.05)
+		(start 95.95 -42.95)
+		(end 82.05 -29.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46450,8 +46428,8 @@
 		(uuid "8725fe32-aa83-4d60-a861-81ec5bdb3785")
 	)
 	(gr_line
-		(start -100.05 12.95)
-		(end -100.05 -0.95)
+		(start -100.05 16.95)
+		(end -100.05 3.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46460,8 +46438,8 @@
 		(uuid "8755287f-d55f-4bfa-9755-850ad3336f36")
 	)
 	(gr_line
-		(start -64.05 -15.05)
-		(end -64.05 -28.95)
+		(start -64.05 -17.05)
+		(end -64.05 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46470,8 +46448,8 @@
 		(uuid "87d7b38d-2325-4328-9103-3f3f78ff6785")
 	)
 	(gr_line
-		(start 95.95 6.95)
-		(end 82.05 6.95)
+		(start 95.95 4.95)
+		(end 82.05 4.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46501,8 +46479,8 @@
 		(uuid "8952bc31-735b-447a-921f-b42221a3ac2e")
 	)
 	(gr_line
-		(start -100.05 -4.05)
-		(end -100.05 -17.95)
+		(start -100.05 -0.05)
+		(end -100.05 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46511,8 +46489,8 @@
 		(uuid "8a6d7592-8daa-4123-b1c1-622ac6ab3325")
 	)
 	(gr_line
-		(start 113.95 -17.95)
-		(end 113.95 -4.05)
+		(start 113.95 -13.95)
+		(end 113.95 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46521,8 +46499,8 @@
 		(uuid "8a9f5824-f4f8-4b15-bb2a-edac1baa8280")
 	)
 	(gr_line
-		(start -82.05 -40.95)
-		(end -95.95 -40.95)
+		(start -82.05 -42.95)
+		(end -95.95 -42.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46531,8 +46509,8 @@
 		(uuid "8e0abff1-f898-40f4-a283-2c4133b40bc3")
 	)
 	(gr_line
-		(start 82.05 -27.05)
-		(end 82.05 -40.95)
+		(start 82.05 -29.05)
+		(end 82.05 -42.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46541,8 +46519,8 @@
 		(uuid "8f224de1-451c-4747-ab62-09df98eb0f66")
 	)
 	(gr_line
-		(start 100.05 -21.05)
-		(end 100.05 -34.95)
+		(start 100.05 -17.05)
+		(end 100.05 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46571,8 +46549,8 @@
 		(uuid "8fc95fdf-4bff-4e80-9acc-11c0e1b6916b")
 	)
 	(gr_line
-		(start -82.05 -10.05)
-		(end -95.95 -23.95)
+		(start -82.05 -12.05)
+		(end -95.95 -25.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46591,8 +46569,8 @@
 		(uuid "91ead2ce-35b1-400d-b340-eece354cae43")
 	)
 	(gr_line
-		(start -95.95 -40.95)
-		(end -95.95 -27.05)
+		(start -95.95 -42.95)
+		(end -95.95 -29.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46601,8 +46579,8 @@
 		(uuid "9b47a19e-c45c-4a8d-ae07-f71a9fc147c3")
 	)
 	(gr_line
-		(start -64.05 -45.95)
-		(end -77.95 -45.95)
+		(start -64.05 -47.95)
+		(end -77.95 -47.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46611,8 +46589,8 @@
 		(uuid "9c467917-c041-4969-aae3-e1b5dc4feab4")
 	)
 	(gr_line
-		(start -95.95 -23.95)
-		(end -95.95 -10.05)
+		(start -95.95 -25.95)
+		(end -95.95 -12.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46661,8 +46639,8 @@
 		(uuid "a2b4fb65-d254-47c3-8b63-0244274d7498")
 	)
 	(gr_line
-		(start -100.05 -21.05)
-		(end -100.05 -34.95)
+		(start -100.05 -17.05)
+		(end -100.05 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46671,8 +46649,8 @@
 		(uuid "a3fea2b7-a5fb-4df5-ac00-8199f1c908b5")
 	)
 	(gr_line
-		(start -100.05 -17.95)
-		(end -113.95 -17.95)
+		(start -100.05 -13.95)
+		(end -113.95 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46681,8 +46659,8 @@
 		(uuid "a4a9c820-3452-4a39-ae07-5a9db96edb16")
 	)
 	(gr_line
-		(start 82.05 -40.95)
-		(end 95.95 -40.95)
+		(start 82.05 -42.95)
+		(end 95.95 -42.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46731,8 +46709,8 @@
 		(uuid "a9fea2ad-4c78-4f41-9a1a-06a4a8a1153b")
 	)
 	(gr_line
-		(start 77.95 -11.95)
-		(end 64.05 1.95)
+		(start 77.95 -13.95)
+		(end 64.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46741,8 +46719,8 @@
 		(uuid "aa5f425b-2565-48e0-9703-962af32c9d44")
 	)
 	(gr_line
-		(start 64.05 -32.05)
-		(end 64.05 -45.95)
+		(start 64.05 -34.05)
+		(end 64.05 -47.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46751,8 +46729,8 @@
 		(uuid "ab224a30-e090-4259-9e8b-9132f5f121c7")
 	)
 	(gr_line
-		(start -113.95 -4.05)
-		(end -100.05 -4.05)
+		(start -113.95 -0.05)
+		(end -100.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46761,8 +46739,8 @@
 		(uuid "ae8548af-bdb4-4d01-89bb-26007914e82a")
 	)
 	(gr_line
-		(start -113.95 -34.95)
-		(end -113.95 -21.05)
+		(start -113.95 -30.95)
+		(end -113.95 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46771,8 +46749,8 @@
 		(uuid "aff272fc-fab0-4155-adb9-4b884463cfac")
 	)
 	(gr_line
-		(start 64.05 -15.05)
-		(end 64.05 -28.95)
+		(start 64.05 -17.05)
+		(end 64.05 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46792,8 +46770,8 @@
 		(uuid "b0557c06-45f8-4e44-9995-9f35946399ab")
 	)
 	(gr_line
-		(start 64.05 -41.95)
-		(end 77.95 -41.95)
+		(start 64.05 -43.95)
+		(end 77.95 -43.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46883,8 +46861,8 @@
 		(uuid "b7e7f373-dc3e-4463-bfab-dafc486a3dbb")
 	)
 	(gr_line
-		(start 95.95 -40.95)
-		(end 95.95 -27.05)
+		(start 95.95 -42.95)
+		(end 95.95 -29.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46893,8 +46871,8 @@
 		(uuid "b9256fd9-b1ff-4704-8862-f256fa51d1ed")
 	)
 	(gr_line
-		(start 64.05 1.95)
-		(end 64.05 -11.95)
+		(start 64.05 -0.05)
+		(end 64.05 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46933,8 +46911,8 @@
 		(uuid "bd280bff-55e7-44d9-9b93-a6f2b7b2bc85")
 	)
 	(gr_line
-		(start -100.05 -0.95)
-		(end -113.95 -0.95)
+		(start -100.05 3.05)
+		(end -113.95 3.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46963,8 +46941,8 @@
 		(uuid "c19a4b61-cf53-4dfa-9d3a-1fd692f90676")
 	)
 	(gr_line
-		(start -77.95 -32.05)
-		(end -64.05 -32.05)
+		(start -77.95 -34.05)
+		(end -64.05 -34.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46983,8 +46961,8 @@
 		(uuid "c2c2a9d4-e7d2-427d-bad4-4d96af0ef16b")
 	)
 	(gr_line
-		(start 113.95 -21.05)
-		(end 100.05 -21.05)
+		(start 113.95 -17.05)
+		(end 100.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -46993,8 +46971,8 @@
 		(uuid "c3354e1f-ccbb-455f-9b4f-fefe5e5bb780")
 	)
 	(gr_line
-		(start 95.95 -10.05)
-		(end 82.05 -10.05)
+		(start 95.95 -12.05)
+		(end 82.05 -12.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47003,8 +46981,8 @@
 		(uuid "c457471d-1ba0-49e7-84a1-1bb6cd70e76b")
 	)
 	(gr_line
-		(start 113.95 -4.05)
-		(end 100.05 -4.05)
+		(start 113.95 -0.05)
+		(end 100.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47013,8 +46991,8 @@
 		(uuid "cb0c6526-7ed1-4388-87ac-01665dfa8208")
 	)
 	(gr_line
-		(start -64.05 -32.05)
-		(end -64.05 -45.95)
+		(start -64.05 -34.05)
+		(end -64.05 -47.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47034,8 +47012,8 @@
 		(uuid "cc88cbad-ac3b-4422-b4bf-822205f10180")
 	)
 	(gr_line
-		(start -64.05 -11.95)
-		(end -77.95 -11.95)
+		(start -64.05 -13.95)
+		(end -77.95 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47044,8 +47022,8 @@
 		(uuid "ce1ba34a-8eff-4470-bcc6-4e265a984ff7")
 	)
 	(gr_line
-		(start -113.95 12.95)
-		(end -100.05 12.95)
+		(start -113.95 16.95)
+		(end -100.05 16.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47065,8 +47043,8 @@
 		(uuid "cf4295e6-6063-4898-a283-2666a7bb96e9")
 	)
 	(gr_line
-		(start -113.95 -0.95)
-		(end -113.95 12.95)
+		(start -113.95 3.05)
+		(end -113.95 16.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47105,8 +47083,8 @@
 		(uuid "d6792c92-0611-446a-a4fb-04a5064426f7")
 	)
 	(gr_line
-		(start -95.95 -27.05)
-		(end -82.05 -27.05)
+		(start -95.95 -29.05)
+		(end -82.05 -29.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47145,8 +47123,8 @@
 		(uuid "dd92bf15-ab4f-4b12-b926-17271d5d4594")
 	)
 	(gr_line
-		(start -113.95 -0.95)
-		(end -100.05 12.95)
+		(start -113.95 3.05)
+		(end -100.05 16.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47155,8 +47133,8 @@
 		(uuid "de14a331-9e89-44cd-b009-f3884e998e0d")
 	)
 	(gr_line
-		(start -95.95 -6.95)
-		(end -95.95 6.95)
+		(start -95.95 -8.95)
+		(end -95.95 4.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47175,8 +47153,8 @@
 		(uuid "e101f0c3-e437-42b5-a05d-38ef8839df2d")
 	)
 	(gr_line
-		(start -77.95 1.95)
-		(end -64.05 1.95)
+		(start -77.95 -0.05)
+		(end -64.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47205,8 +47183,8 @@
 		(uuid "e7da7e8b-91de-4f4c-a1e5-adacbcd5a60d")
 	)
 	(gr_line
-		(start 100.05 -17.95)
-		(end 113.95 -17.95)
+		(start 100.05 -13.95)
+		(end 113.95 -13.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47215,8 +47193,8 @@
 		(uuid "ea5d0ef8-35a6-4125-b0fe-5aba09b4f0ee")
 	)
 	(gr_line
-		(start 113.95 12.95)
-		(end 100.05 12.95)
+		(start 113.95 16.95)
+		(end 100.05 16.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47235,8 +47213,8 @@
 		(uuid "ed9ac8bb-f5ad-4cb6-8efb-29d49d841723")
 	)
 	(gr_line
-		(start -82.05 -23.95)
-		(end -95.95 -23.95)
+		(start -82.05 -25.95)
+		(end -95.95 -25.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47255,8 +47233,8 @@
 		(uuid "f01835f8-2da7-442c-be77-a3f326f3cac9")
 	)
 	(gr_line
-		(start 95.95 -6.95)
-		(end 95.95 6.95)
+		(start 95.95 -8.95)
+		(end 95.95 4.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47265,8 +47243,8 @@
 		(uuid "f120c33d-a5e2-45c3-a278-a07415ea4fb3")
 	)
 	(gr_line
-		(start -77.95 -28.95)
-		(end -64.05 -15.05)
+		(start -77.95 -30.95)
+		(end -64.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47275,8 +47253,8 @@
 		(uuid "f24a5fb2-88dd-4f6b-8608-f011443c96c5")
 	)
 	(gr_line
-		(start 77.95 1.95)
-		(end 64.05 1.95)
+		(start 77.95 -0.05)
+		(end 64.05 -0.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47306,8 +47284,8 @@
 		(uuid "f71c0cc3-8e75-4c53-b529-883ec74ef341")
 	)
 	(gr_line
-		(start 64.05 -28.95)
-		(end 77.95 -28.95)
+		(start 64.05 -30.95)
+		(end 77.95 -30.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47316,8 +47294,8 @@
 		(uuid "f837cfb7-00a4-4efe-b8c9-53d0efd8e4db")
 	)
 	(gr_line
-		(start 113.95 -0.95)
-		(end 100.05 12.95)
+		(start 113.95 3.05)
+		(end 100.05 16.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47326,8 +47304,8 @@
 		(uuid "fd1c8e5f-483b-4d4a-9547-d7c56e7efa0b")
 	)
 	(gr_line
-		(start 77.95 -28.95)
-		(end 64.05 -15.05)
+		(start 77.95 -30.95)
+		(end 64.05 -17.05)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47345,27 +47323,6 @@
 		(layer "Cmts.User")
 		(uuid "fe245120-6fcd-4e5b-8bec-111e85d38794")
 	)
-	(gr_line
-		(start -46.578926 24.755529)
-		(end -46.578926 25.346619)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "008607ef-11af-4934-87ee-6d97b37caadf")
-	)
-	(gr_arc
-		(start -48.744108 21.356875)
-		(mid -47.16621 22.740656)
-		(end -46.578926 24.755529)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "00c3f42b-3358-4630-a0f8-bf1b7bae55de")
-	)
 	(gr_arc
 		(start 14.014284 46.378681)
 		(mid 12.293847 46.453798)
@@ -47377,20 +47334,10 @@
 		(layer "Edge.Cuts")
 		(uuid "012e66c9-1b42-4405-be8f-0e240fd847d0")
 	)
-	(gr_line
-		(start 48.744108 21.356875)
-		(end 57.87012 17.101346)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "066fd6b4-8505-4bc7-84e5-0fc7d3a7034f")
-	)
 	(gr_arc
-		(start -116 16.75)
-		(mid -117.59099 16.09099)
-		(end -118.25 14.5)
+		(start -116 20.75)
+		(mid -117.59099 20.09099)
+		(end -118.25 18.5)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47398,20 +47345,9 @@
 		(layer "Edge.Cuts")
 		(uuid "096f50f2-c55f-4f46-a155-0ea1d0e649c7")
 	)
-	(gr_arc
-		(start -45.279817 27.385812)
-		(mid -46.226554 26.555541)
-		(end -46.578926 25.346619)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "0c14407e-842e-49a6-904a-d544514e13c7")
-	)
 	(gr_line
-		(start 118.25 14.5)
-		(end 118.25 -47.5)
+		(start 118.25 18.5)
+		(end 118.25 -49.5)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47420,8 +47356,8 @@
 		(uuid "0c86b0df-2876-4621-aa58-94b706aff8ab")
 	)
 	(gr_line
-		(start -20.173023 -49.75)
-		(end -116 -49.75)
+		(start -20.173023 -51.75)
+		(end -116 -51.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47440,7 +47376,7 @@
 		(uuid "18d04869-e76f-4786-a1bd-5702d80a6971")
 	)
 	(gr_line
-		(start -17.923023 -47.5)
+		(start -17.923023 -49.5)
 		(end -17.92302 -42.999997)
 		(stroke
 			(width 0.05)
@@ -47460,39 +47396,50 @@
 		(uuid "23c3fe04-eb33-4fd1-8ecd-f835cb5609b0")
 	)
 	(gr_line
-		(start 59.454938 16.75)
-		(end 116 16.75)
+		(start 116 20.75)
+		(end 98.5 20.75)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "31980760-f8a5-429c-adb1-0413fa2b3c69")
+		(uuid "178a4466-0a25-4197-a67e-3af604b3d60d")
 	)
 	(gr_arc
-		(start -59.454938 16.75)
-		(mid -58.643287 16.838882)
-		(end -57.87012 17.101346)
+		(start 98.5 20.75)
+		(mid 97.43934 20.31066)
+		(end 97 19.25)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "3269516d-90a8-4a7f-9916-50bde46bf9bc")
+		(uuid "76181669-9598-4ea3-8a5a-96d08e48845a")
 	)
 	(gr_line
-		(start 34.121041 32.589235)
-		(end 45.279817 27.385812)
+		(start 97 19.25)
+		(end 97 18.25)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "34c0108a-9214-4a24-a83f-777467ee8838")
+		(uuid "0b86667e-5555-4986-9755-71e0b6cfbac5")
+	)
+	(gr_arc
+		(start 97 18.25)
+		(mid 96.56066 17.18934)
+		(end 95.5 16.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "14e8a90a-4014-44e1-b327-6aaa424e8224")
 	)
 	(gr_line
-		(start 116 -49.75)
-		(end 20.173023 -49.75)
+		(start 116 -51.75)
+		(end 20.173023 -51.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47501,9 +47448,9 @@
 		(uuid "379b1cbf-e26d-4c26-91c5-cc20745b898b")
 	)
 	(gr_arc
-		(start 118.25 14.5)
-		(mid 117.59099 16.09099)
-		(end 116 16.75)
+		(start 118.25 18.5)
+		(mid 117.59099 20.09099)
+		(end 116 20.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47552,9 +47499,9 @@
 		(uuid "592c47ee-d7fc-4aff-8f03-e4522a65b09a")
 	)
 	(gr_arc
-		(start -20.173023 -49.75)
-		(mid -18.582018 -49.090998)
-		(end -17.923023 -47.5)
+		(start -20.173023 -51.75)
+		(mid -18.582018 -51.090998)
+		(end -17.923023 -49.5)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47563,36 +47510,57 @@
 		(uuid "5bc548ce-2f87-4c46-b729-befc1ba097a1")
 	)
 	(gr_line
-		(start -116 16.75)
-		(end -59.454938 16.75)
+		(start -116 20.75)
+		(end -98.5 20.75)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "63d6087b-fbf4-410c-baab-146f6ca655c3")
+		(uuid "b751b641-e0bd-443c-bfcf-320490be6209")
 	)
 	(gr_arc
-		(start -118.25 -47.5)
-		(mid -117.59099 -49.09099)
-		(end -116 -49.75)
+		(start -98.5 20.75)
+		(mid -97.43934 20.31066)
+		(end -97 19.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4dc0c3c3-329f-4105-bf95-02927b96cec0")
+	)
+	(gr_line
+		(start -97 19.25)
+		(end -97 18.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c59d1843-fe5e-4c63-8a08-d9918028d0ec")
+	)
+	(gr_arc
+		(start -97 18.25)
+		(mid -96.56066 17.18934)
+		(end -95.5 16.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a45d368c-c907-468f-a5d4-6d5a53e55cf1")
+	)
+	(gr_arc
+		(start -118.25 -49.5)
+		(mid -117.59099 -51.09099)
+		(end -116 -51.75)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
 		(layer "Edge.Cuts")
 		(uuid "66f18ba9-a94e-42ff-844e-e9e7503a2e8f")
-	)
-	(gr_arc
-		(start 57.87012 17.101346)
-		(mid 58.64329 16.83889)
-		(end 59.454938 16.75)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "6759cb0c-d7d4-4e3f-8ac8-eb74dde2439a")
 	)
 	(gr_arc
 		(start -34.121041 32.589235)
@@ -47636,8 +47604,8 @@
 		(uuid "77180471-2d88-4dfa-a873-327aa9e67d24")
 	)
 	(gr_line
-		(start -118.25 -47.5)
-		(end -118.25 14.5)
+		(start -118.25 -49.5)
+		(end -118.25 18.5)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47657,9 +47625,9 @@
 		(uuid "7ed6e32d-fe65-48c5-a752-d0bb3c32829c")
 	)
 	(gr_arc
-		(start 116 -49.75)
-		(mid 117.59099 -49.09099)
-		(end 118.25 -47.5)
+		(start 116 -51.75)
+		(mid 117.59099 -51.09099)
+		(end 118.25 -49.5)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47720,7 +47688,7 @@
 		(uuid "84341347-2267-4f80-80af-8872dcfc408d")
 	)
 	(gr_line
-		(start 17.923023 -47.5)
+		(start 17.923023 -49.5)
 		(end 17.923023 -43)
 		(stroke
 			(width 0.1)
@@ -47729,31 +47697,10 @@
 		(layer "Edge.Cuts")
 		(uuid "8c4103ba-0361-4d03-95e0-c9fdba9f3ac8")
 	)
-	(gr_line
-		(start -45.279817 27.385812)
-		(end -34.121041 32.589235)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "96e9c82f-875b-43b9-8322-bebaea948dd8")
-	)
 	(gr_arc
-		(start 46.578926 24.755529)
-		(mid 47.166208 22.740655)
-		(end 48.744108 21.356875)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "980f2064-80bf-4aed-9c92-561a3a3d91e5")
-	)
-	(gr_arc
-		(start 17.923023 -47.5)
-		(mid 18.582033 -49.09099)
-		(end 20.173023 -49.75)
+		(start 17.923023 -49.5)
+		(mid 18.582033 -51.09099)
+		(end 20.173023 -51.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -47804,17 +47751,6 @@
 		(uuid "d720bd9c-996a-4098-9755-2f70cf249486")
 	)
 	(gr_arc
-		(start 46.578926 25.346619)
-		(mid 46.226557 26.555543)
-		(end 45.279817 27.385812)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "e05006a7-d4a1-48c9-866c-69a6a2fd359b")
-	)
-	(gr_arc
 		(start -4.927991 26.893064)
 		(mid -3.764574 28.162711)
 		(end -3.83969 29.883147)
@@ -47848,16 +47784,6 @@
 		(uuid "e47fe097-8814-4635-b2b9-64995213f037")
 	)
 	(gr_line
-		(start -57.87012 17.101346)
-		(end -48.744108 21.356875)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "e9fdf799-530e-4cb4-9c1c-aa02db07e070")
-	)
-	(gr_line
 		(start -15.423023 -43)
 		(end 15.423026 -42.999997)
 		(stroke
@@ -47866,16 +47792,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "f03b9454-b63f-4df6-9462-b3570aa8b0e3")
-	)
-	(gr_line
-		(start 46.578926 25.346619)
-		(end 46.578926 24.755529)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "fafd9895-9717-4ddb-ade5-8a6d46d82a6f")
 	)
 	(gr_line
 		(start -17.923023 -37)
@@ -82432,5 +82348,193 @@
 				(xy -20.228597 -49.4495)
 			)
 		)
+	)
+	(gr_line
+		(start -95.5 16.75)
+		(end -84.75 16.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "773e994b-e5d3-412b-9b45-69d38217366f")
+	)
+	(gr_arc
+		(start -84.75 16.75)
+		(mid -83.15901 16.09101)
+		(end -82.5 14.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9023cc92-d5e4-4207-9b87-46edcb75b700")
+	)
+	(gr_line
+		(start -82.5 14.5)
+		(end -82.5 1.48)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a25b3ea9-7ff3-47b4-b832-a37a0f12fd7b")
+	)
+	(gr_arc
+		(start -82.5 1.48)
+		(mid -82.265685 0.914315)
+		(end -81.7 0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5f58d7eb-569b-4268-839c-87dfc1a46386")
+	)
+	(gr_line
+		(start -81.7 0.68)
+		(end -45.9 0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f8aa5afb-2213-4554-bee1-9a34047a87d5")
+	)
+	(gr_arc
+		(start -45.9 0.68)
+		(mid -45.334315 0.914315)
+		(end -45.1 1.48)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a7df2eeb-f28f-4269-aec9-4860a96e101d")
+	)
+	(gr_line
+		(start -45.1 1.48)
+		(end -45.1 26.5141)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b6f075d8-0ea6-41cc-be74-b2dfddb3f9f6")
+	)
+	(gr_arc
+		(start -45.1 26.5141)
+		(mid -44.8651 27.32)
+		(end -44.2339 27.8735)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "69db1f06-2960-4200-821b-62714bb7ebbd")
+	)
+	(gr_line
+		(start -44.2339 27.8735)
+		(end -34.121041 32.589235)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "28ba36ef-de01-4f90-839a-b5e4486da5c9")
+	)
+	(gr_line
+		(start 95.5 16.75)
+		(end 84.75 16.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ab2f806a-2af3-48e3-9157-5f807f5a6b90")
+	)
+	(gr_arc
+		(start 84.75 16.75)
+		(mid 83.15901 16.09101)
+		(end 82.5 14.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9b4ff545-2a76-4206-b5b3-4d1fa5571807")
+	)
+	(gr_line
+		(start 82.5 14.5)
+		(end 82.5 1.48)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4564ccb8-0b8b-4ef6-8c9a-cf588b07eab3")
+	)
+	(gr_arc
+		(start 82.5 1.48)
+		(mid 82.265685 0.914315)
+		(end 81.7 0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7c43f7f9-838b-475f-8ef3-35553de3118e")
+	)
+	(gr_line
+		(start 81.7 0.68)
+		(end 45.9 0.68)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0edda414-298b-489f-87dd-22fcccf17638")
+	)
+	(gr_arc
+		(start 45.9 0.68)
+		(mid 45.334315 0.914315)
+		(end 45.1 1.48)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9127253e-7102-4493-9060-739fd72b56b7")
+	)
+	(gr_line
+		(start 45.1 1.48)
+		(end 45.1 26.5141)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9feed476-4faa-4052-95ab-a57dd3df73ae")
+	)
+	(gr_arc
+		(start 45.1 26.5141)
+		(mid 44.8651 27.32)
+		(end 44.2339 27.8735)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8f67e4e3-5e83-4d3a-a8b7-4999454744ce")
+	)
+	(gr_line
+		(start 44.2339 27.8735)
+		(end 34.121041 32.589235)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "04d911cf-b4a7-4ab5-a2a6-026fffa75ee6")
 	)
 )
